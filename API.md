@@ -1,5 +1,5 @@
 # Général
-  L'api est développé en Rust. Pour le framework web, nous avons utilisés **Actix-web**. Ce framework nous permet de construire les endpoints et de gérer les échanges Http.
+  L'api est développé en Rust. Pour le framework web, nous avons utilisés **Actix-web**. Ce framework nous permet de construire les endpoints et de gérer les échanges Http.  
 Pour gérer la connexion à la base de données PostgreSQL, nous utilisons l'ORM **Diesel**.
 # Endpoints
   
